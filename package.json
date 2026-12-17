@@ -1,0 +1,66 @@
+{
+  "name": "highlightkit",
+  "version": "0.1.0",
+  "description": "Tiny, zero-dependency TypeScript toolkit for the CSS Custom Highlight API: DOM-safe text search across elements, Unicode-aware matching, named highlight registry helpers and React 19 hooks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Murat Yılmaz (https://github.com/yilmazmurad)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yilmazmurad/highlightkit.git"
+  },
+  "homepage": "https://github.com/yilmazmurad/highlightkit#readme",
+  "keywords": [
+    "css-custom-highlight-api",
+    "custom-highlight",
+    "highlight",
+    "css-highlights",
+    "find-in-page",
+    "search",
+    "text-highlight",
+    "ranges",
+    "react",
+    "hooks",
+    "ssr",
+    "web-platform"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "README.tr.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
